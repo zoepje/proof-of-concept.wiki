@@ -1,3 +1,3 @@
-# 🏠 [Home](https://github.com/zoepje/user-experience-enhanced-website/wiki)
-* 📌 [Inhoudsopgave](https://github.com/zoepje/user-experience-enhanced-website/wiki#inhoudsopgave)
-* ✔️ [Definitions of Done](https://github.com/zoepje/user-experience-enhanced-website/wiki#definitions-of-done)
+# 🏠 [Home](https://github.com/zoepje/proof-of-concept/wiki)
+* 📌 [Inhoudsopgave](https://github.com/zoepje/proof-of-concept/wiki#inhoudsopgave)
+* ✔️ [Definitions of Done](https://github.com/zoepje/proof-of-concept/wiki#definitions-of-done)
