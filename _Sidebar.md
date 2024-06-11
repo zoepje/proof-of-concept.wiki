@@ -7,3 +7,6 @@
 * [✍ Ontwerpen](https://github.com/zoepje/proof-of-concept/wiki/2.-Ontwerpen#-iteratie-1)
 * [🛠️ Bouwen](https://github.com/zoepje/proof-of-concept/wiki/3.-Bouwen#-iteratie-1)
 * [⚙️ Integreren](https://github.com/zoepje/proof-of-concept/wiki/4.-Integreren#-iteratie-1)
+
+## ➰ Iteratie 2
+* [🛠️ Bouwen](https://github.com/zoepje/proof-of-concept/wiki/3.-Bouwen#-iteratie-2)
