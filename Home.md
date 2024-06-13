@@ -1,9 +1,9 @@
 ## Inhoudsopgave
-* 🤔 [Analyseren]()
-* ✍️ [Ontwerpen]()
-* 🛠️ [Bouwen]()
-* ⚙️ [Integreren]()
-* 📊 [Testen]()
+* 🤔 [Analyseren](https://github.com/zoepje/proof-of-concept/wiki/1.-Analyseren)
+* ✍️ [Ontwerpen](https://github.com/zoepje/proof-of-concept/wiki/2.-Ontwerpen)
+* 🛠️ [Bouwen](https://github.com/zoepje/proof-of-concept/wiki/3.-Bouwen)
+* ⚙️ [Integreren](https://github.com/zoepje/proof-of-concept/wiki/4.-Integreren)
+* 📊 [Testen](https://github.com/zoepje/proof-of-concept/wiki/5.-Testen)
 
 ## Definitions of done
 - [ ] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
